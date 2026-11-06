@@ -18,7 +18,7 @@ The papers copy no text, and they cite every table and figure.
 
 ## What the audit found
 
-Verifying a source before use does not guarantee that its identifier survives drafting. The 2026 paper tested this directly by re-checking the fourteen sources of the 2025 review: nine carried an incorrect DOI or preprint identifier, although their titles and authors were accurate, and one source could not be located under any title, author, or identifier. The 2025 paper remains in this collection unchanged, with a note on its reference list, because the error and its correction are both part of the record.
+Verifying a source before use does not guarantee that its identifier survives drafting. The 2026 paper tested this directly by re-checking the fourteen sources of the 2025 review: nine carried an incorrect DOI or preprint identifier, although their titles and authors were accurate, and one source could not be located under any title, author, or identifier. The 2025 paper remains in this collection with its reference list as first written, and a note, because the error and its correction are both part of the record.
 
 The consequence is a final check. A last pass resolves every identifier in a finished manuscript against the source read in step 1, because drafting can damage what collection verified.
 
